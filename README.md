@@ -1,6 +1,7 @@
 # EX01 Developing a Simple Webserver
 ## Date:
-16-10-2026
+30-11-2026
+Reg.no:26003666
 ## AIM:
 To develop a simple webserver to serve html pages and display the list of protocols in TCP/IP Protocol Suite.
 
@@ -77,7 +78,7 @@ Open a browser and navigate to http://127.0.0.1:8000 (or the assigned port).
         <li>Wi-Fi</li>
         <li>PPP</li>
         <li>ARP</li>
-    </ul>
+ S   </ul>
 
 </body>
 </html>
